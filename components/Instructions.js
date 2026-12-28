@@ -16,7 +16,7 @@ export default function Instructions() {
         <View style={{...container.style, backgroundColor: theme.bgColour, paddingBottom: 30, paddingTop: 24}}>
             <ScrollView style={{width: '100%'}}>
                 <Text style={{...text.style.heading}}>How to play</Text>
-                <Text style={{...text.style.text}}>Select a free space on the grid, then choose a colour from the pallete.</Text>
+                <Text style={{...text.style.text}}>Select a free space on the grid, then choose a colour from the palette.</Text>
                 <Text style={{...text.style.text}}>Score a point by matching colours in one of the following shapes:</Text>
                 <View style={styles.shapeRow}>
                     <Shape cols={1} rotation="0" />
